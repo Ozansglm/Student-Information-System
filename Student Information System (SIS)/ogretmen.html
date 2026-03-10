@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öğrenci Bilgi Sistemi (ÖBS)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="Başlik">
+        <div class="logo">
+            <a href="ana.html"><img src="logo.png" alt="logo" width="70"></a>
+        </div>
+        <div class="Başlik_isim">Öğrenci Bilgi Sistemi(ÖBS)</div>
+    </div>
+    <div class="Kutu_Giris">
+        <div class="Giriş_kutu">
+            <form method="post" action="öğretmen_giris.php">
+                <input type="text" class="isim_giris" placeholder="Öğretmen İD" name="ogretmen_no" id="ogretmen_no">
+                <input type="password" class="isim_giris" placeholder="Öğretmen Şifre" name="isim_giris" id="isim_giris">
+
+                <div class="buton_grup">
+                    <div class="buton_sol">
+                        <button type="submit" class="buton">Giriş</button>
+                    </div>
+                    <div class="buton_sag">
+                        <button type="button" class="buton_kayit" onclick="window.location.href='ogretmen_kayit.php';">Kayıt ol</button>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+
+</body>
+</html>
